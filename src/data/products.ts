@@ -1,70 +1,54 @@
+// src/data/products.ts
+
 export type Product = {
   id: string
   title: string
+  brand: string // REQUIRED: Brand name (e.g., Creed, Dior)
+  category: string // REQUIRED: Fragrance type (e.g., Citrus, Woody, Niche)
   description: string
-  price: number
-  regularPrice?: number
+  price: number // Base starting price for the smallest decant (e.g., 3ml)
+  regularPrice?: number // Optional retail price of the full bottle equivalent
   images: string[]
 }
 
 export const PRODUCTS: Product[] = [
   {
     id: "prod-001",
-    title: "হিটার জগ — ৫৫°C অটো টেম্পারেচার কন্ট্রোল",
+    title: "Aventus - Signature Decant",
+    brand: "Creed",
+    category: "Niche",
     description: `
-শীতের সকালে বা অফিসে চা–কফির জন্য গরম পানি চান?  
-এই **স্মার্ট হিটার জগ** দিচ্ছে আপনাকে *৫৫°C অটো টেম্পারেচার কন্ট্রোল* — পানি থাকবে গরম, আর আপনার দিন হবে আরও আরামদায়ক ☕🔥
-
-✨ **স্পেশাল ফিচারসঃ**
-- ✅ দ্রুত পানি গরম করে
-- ✅ ৫৫°C অটো টেম্পারেচার মেইন্টেইন
-- ✅ স্টেইনলেস স্টিল ইনার লেয়ার (হাইজেনিক ও নিরাপদ)
-- ✅ বিদ্যুৎ সাশ্রয়ী ও সহজে বহনযোগ্য
-- ✅ অফিস, বাসা, হোস্টেল — যেকোনো জায়গায় ব্যবহারযোগ্য
-
-💡 **কেন ব্যবহার করবেন?**
-- সুপার ফাস্ট হিটিং
-- চা/কফি/বেবি ফুড–এর জন্য আদর্শ
-- বারবার পানি গরম করার ঝামেলা শেষ!
-- ব্যস্ত লাইফস্টাইলে পারফেক্ট গ্যাজেট
-
-💰 **মূল্য:** মাত্র ১৬৫০ টাকা  
-🏠 **গৃহিণী, অফিস ব্যবহারকারী ও ছাত্রছাত্রী — সবার জন্য পারফেক্ট**
-
-📦 **আজই অর্ডার করুন — স্টক সীমিত!**
+      The iconic, woody and refreshing scent of success. Featuring notes of pineapple, birch, and musk. 
+      Available in 3ml, 5ml, 10ml, and 20ml decants.
     `,
-    price: 1650,
-    regularPrice: 2350,
-    images: ["/products/1.jpg", "/products/2.jpg"]
+    price: 3500, // Starting price for 3ml
+    regularPrice: 4500,
+    images: ["/perfumes/aventus_main.jpg", "/perfumes/aventus_bottle.jpg"],
   },
 
   {
-    id: "Sensor-Holder",
-    title: "ইন্টেলিজেন্ট মুভমেন্ট সেন্সর লাইট হোল্ডার",
+    id: "prod-002",
+    title: "Sauvage Elixir",
+    brand: "Dior",
+    category: "Designer",
     description: `
-🔌 **ইন্টেলিজেন্ট ইন্ডাকশন ল্যাম্প হোল্ডার** — এখন থেকে আলো জ্বলবে আপনার উপস্থিতিতেই!
-
-✨ ঘরে ঢুকলেই স্বয়ংক্রিয়ভাবে লাইট অন — বেরিয়ে গেলেই অফ!  
-বিদ্যুৎ বাঁচান 💡 আর স্মার্টভাবে ঘর আলোকিত রাখুন 🌙
-
-⭐ **মূল ফিচারঃ**
-• অটো সেন্সর টেকনোলজি (মানুষের মুভমেন্টে কাজ করে)  
-• ৩৬০° ডিটেকশন রেঞ্জ  
-• ইনস্টল করা সহজ — শুধু ল্যাম্প হোল্ডারে লাগান  
-• ঘর, অফিস, করিডোর, বাথরুম বা বারান্দায় পারফেক্ট  
-
-💡 **কেন ব্যবহার করবেন?**
-• অন্ধকারে সুইচ খোঁজার ঝামেলা নেই  
-• নিরাপত্তা বৃদ্ধি পায়  
-• বিদ্যুৎ সাশ্রয় হয়  
-• বাচ্চা ও বয়স্কদের জন্য আদর্শ  
+      An ultra-concentrated version, featuring spicy notes of grapefruit, cinnamon, and patchouli. A sophisticated and powerful trail.
     `,
-    price: 600,
-    regularPrice: 750,
-    images: [
-      "/products/holder1.jpg",
-      "/products/holder2.jpg",
-      "/products/holder3.jpg"
-    ]
-  }
+    price: 1800, // Starting price for 3ml
+    regularPrice: 2500,
+    images: ["/perfumes/sauvage_elixir.jpg", "/perfumes/sauvage_note.jpg"],
+  },
+  
+  {
+    id: "prod-003",
+    title: "Tobacco Vanille",
+    brand: "Tom Ford",
+    category: "Gourmand",
+    description: `
+      An opulent, warm, and spicy fragrance reminiscent of an English gentleman's club. Dominated by tobacco leaf and vanilla.
+    `,
+    price: 2800, // Starting price for 3ml
+    regularPrice: 3800,
+    images: ["/perfumes/tobacco_vanille.jpg", "/perfumes/tomford_set.jpg"],
+  },
 ]
